@@ -1,6 +1,6 @@
 # Welcome to the Dead by Daylight API wiki!
 
-_First, this API is not affiliated with [BEHAVIOUR](https://www.bhvr.com) or any [Dead by Daylight](https://deadbydaylight.com/en) game company._  
+_First, this API is not affiliated with [Dead by Daylight](https://deadbydaylight.com/en) or any [BEHAVIOUR](https://www.bhvr.com) game company._  
 _I am doing this only for my own app, so I thought it might be useful to someone else._
 
 
