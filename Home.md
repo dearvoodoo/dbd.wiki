@@ -23,7 +23,7 @@ Survivors and Killers images:
 // Survivors
 var portrait_survivor = "https://raw.githubusercontent.com/dearvoodoo/dbd/master/Survivors/Portrait/"+ name_tag + ".png"
 var preview_survivor = "https://raw.githubusercontent.com/dearvoodoo/dbd/master/Survivors/Preview/"+ name_tag + ".png"
-var shopBG_survivor = "https://raw.githubusercontent.com/dearvoodoo/dbd/master/ShopBG/"+ name_tag + ".png"
+var shopBG_survivor = "https://raw.githubusercontent.com/dearvoodoo/dbd/master/Survivors/ShopBG/"+ name_tag + ".png"
 
 // Killers
 var portrait_killer = "https://raw.githubusercontent.com/dearvoodoo/dbd/master/Killers/Portrait/"+ name_tag + ".png"
