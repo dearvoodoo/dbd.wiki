@@ -16,19 +16,19 @@ All options are visible on the API documentation [HERE](https://bridge.buddyweb.
 You can get images simply with `perk_tag` & `name_tag` directly in this repo.  
 Perk images:  
 ```javascript
-var perk_image_url = "https://github.com/dearvoodoo/dbd/Perks/"+ perk_tag + ".png"
+var perk_image_url = "https://raw.githubusercontent.com/dearvoodoo/dbd/master/Perks/"+ perk_tag + ".png"
 ```
 Survivors and Killers images:  
 ```javascript
 // Survivors
-var portrait_survivor = "https://github.com/dearvoodoo/dbd/Survivors/Portrait/"+ name_tag + ".png"
-var preview_survivor = "https://github.com/dearvoodoo/dbd/Survivors/Preview/"+ name_tag + ".png"
-var shopBG_survivor = "https://github.com/dearvoodoo/dbd/Survivors/ShopBG/"+ name_tag + ".png"
+var portrait_survivor = "https://raw.githubusercontent.com/dearvoodoo/dbd/master/Survivors/Portrait/"+ name_tag + ".png"
+var preview_survivor = "https://raw.githubusercontent.com/dearvoodoo/dbd/master/Survivors/Preview/"+ name_tag + ".png"
+var shopBG_survivor = "https://raw.githubusercontent.com/dearvoodoo/dbd/master/ShopBG/"+ name_tag + ".png"
 
 // Killers
-var portrait_killer = "https://github.com/dearvoodoo/dbd/Killers/Portrait/"+ name_tag + ".png"
-var preview_killer = "https://github.com/dearvoodoo/dbd/Killers/Preview/"+ name_tag + ".png"
-var shopBG_killer = "https://github.com/dearvoodoo/dbd/Killers/ShopBG/"+ name_tag + ".png"
+var portrait_killer = "https://raw.githubusercontent.com/dearvoodoo/dbd/master/Killers/Portrait/"+ name_tag + ".png"
+var preview_killer = "https://raw.githubusercontent.com/dearvoodoo/dbd/master/Killers/Preview/"+ name_tag + ".png"
+var shopBG_killer = "https://raw.githubusercontent.com/dearvoodoo/dbd/master/Killers/ShopBG/"+ name_tag + ".png"
 ```
 
 ## Use 
