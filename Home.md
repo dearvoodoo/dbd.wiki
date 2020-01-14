@@ -9,7 +9,7 @@ _I am doing this only for my own app, so I thought it might be useful to someone
 
 ### URL options
 You can add option(s) to an url in order to search something specificly.  
-e.g.if you want informations about **Meg Thomas** you can just add this option at the end of the URL `?name_tag=MT`  
+**e.g.** If you want informations about **Meg Thomas** you can just add this option at the end of the URL `?name_tag=MT`  
 All options are visible on the API documentation [HERE](https://bridge.buddyweb.fr/docs/dbd)
 
 ### Images
